@@ -44,7 +44,7 @@ if "result_data" not in st.session_state:
 
 # 2. 데이터 로드 (경로 의존성 방지 & 방어적 로딩)
 BASE_DIR = Path(__file__).resolve().parent
-CSV_PATH = BASE_DIR / "physical_computing_data.csv"
+CSV_PATH = BASE_DIR / "data.csv"
 
 
 @st.cache_data
